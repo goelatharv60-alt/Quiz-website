@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>Campus Quiz — Test your knowledge</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Campus Quiz home">
+      <span class="brand-icon" aria-hidden="true">Q</span>
+      <span>Campus<span class="brand-accent">Quiz</span></span>
+    </a>
+    <span class="header-note">LEARN · PRACTICE · GROW</span>
+  </header>
+
+  <main class="page-content">
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow"><span class="eyebrow-dot"></span> YOUR QUICK KNOWLEDGE CHECK</p>
+      <h1 id="page-title">Ready to put your<br><span>knowledge to the test?</span></h1>
+      <p class="intro-copy">Take a moment, trust what you know, and see how you do.</p>
+    </section>
+
+    <section class="quiz-panel" aria-label="Multiple-choice quiz">
+      <div class="quiz-toolbar">
+        <div class="quiz-label">
+          <span class="quiz-label-icon" aria-hidden="true">✳</span>
+          <span>General Knowledge</span>
+        </div>
+        <span class="question-count" id="question-count">5 QUESTIONS</span>
+      </div>
+
+      <div class="progress-track" role="progressbar" aria-label="Questions answered" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+
+      <form id="quiz-form">
+        <div id="questions"></div>
+        <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+        <div class="actions">
+          <button class="button button-primary" id="submit-button" type="submit">
+            Submit quiz <span aria-hidden="true">→</span>
+          </button>
+          <button class="button button-secondary" id="restart-button" type="button" hidden>
+            <span aria-hidden="true">↻</span> Try again
+          </button>
+        </div>
+      </form>
+
+      <div class="result" id="result" role="status" aria-live="polite" hidden>
+        <div class="result-badge" aria-hidden="true">✓</div>
+        <div>
+          <p class="result-kicker">QUIZ COMPLETE</p>
+          <h2 id="score-title"></h2>
+          <p id="score-detail"></p>
+        </div>
+      </div>
+    </section>
+
+    <p class="page-footer">Take your time — you’ve got this. <span aria-hidden="true">✦</span></p>
+  </main>
+</body>
+</html>
